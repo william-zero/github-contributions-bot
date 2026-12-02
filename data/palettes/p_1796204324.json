@@ -1,0 +1,12 @@
+{
+  "name": "Deep Ocean",
+  "description": "Colors inspired by bioluminescent deep-sea creatures",
+  "colors": [
+    { "name": "Abyssal Black", "hex": "#0a0e1a", "rgb": [10, 14, 26] },
+    { "name": "Midnight Blue", "hex": "#0d1b4b", "rgb": [13, 27, 75] },
+    { "name": "Bioluminescent Cyan", "hex": "#00f5d4", "rgb": [0, 245, 212] },
+    { "name": "Anglerfish Glow", "hex": "#7b2fff", "rgb": [123, 47, 255] },
+    { "name": "Phosphorescent Green", "hex": "#39ff14", "rgb": [57, 255, 20] },
+    { "name": "Deep Sea Purple", "hex": "#2d1b69", "rgb": [45, 27, 105] }
+  ]
+}
