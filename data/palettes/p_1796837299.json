@@ -1,0 +1,15 @@
+{
+  "name": "Arctic Aurora",
+  "description": "Colors of the northern lights over polar ice",
+  "colors": [
+    {"name": "polar night", "hex": "#0d1b2a", "rgb": [13, 27, 42]},
+    {"name": "deep aurora", "hex": "#1b4332", "rgb": [27, 67, 50]},
+    {"name": "emerald glow", "hex": "#40916c", "rgb": [64, 145, 108]},
+    {"name": "lime corona", "hex": "#74c69d", "rgb": [116, 198, 157]},
+    {"name": "cyan shimmer", "hex": "#a8dadc", "rgb": [168, 218, 220]},
+    {"name": "violet band", "hex": "#7b2d8b", "rgb": [123, 45, 139]},
+    {"name": "magenta fringe", "hex": "#d62598", "rgb": [214, 37, 152]},
+    {"name": "ice white", "hex": "#e9ecef", "rgb": [233, 236, 239]}
+  ],
+  "tags": ["nature", "borealis", "night", "cool", "vibrant"]
+}
