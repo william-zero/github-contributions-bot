@@ -1,0 +1,15 @@
+{
+  "name": "Deep Twilight",
+  "description": "Colors of the sky 20 minutes after sunset — that liminal bruised-purple moment before true dark",
+  "swatches": [
+    { "name": "last light", "hex": "#FF8C69", "rgb": [255, 140, 105] },
+    { "name": "apricot fade", "hex": "#E8785A", "rgb": [232, 120, 90] },
+    { "name": "dusk rose", "hex": "#C45C7A", "rgb": [196, 92, 122] },
+    { "name": "civil twilight", "hex": "#8A3FA0", "rgb": [138, 63, 160] },
+    { "name": "nautical blue", "hex": "#3D2B7C", "rgb": [61, 43, 124] },
+    { "name": "astronomical dusk", "hex": "#1A1240", "rgb": [26, 18, 64] },
+    { "name": "near dark", "hex": "#0A0820", "rgb": [10, 8, 32] }
+  ],
+  "mood": "melancholy beauty, endings, the promise of stars",
+  "best_for": ["gradients", "hero backgrounds", "moody UI themes"]
+}
