@@ -147,3 +147,6 @@ serendipity
 aurora borealis
 serendipity
 ephemeral
+serendipitous
+ephemeral
+luminescent
