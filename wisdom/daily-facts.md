@@ -46,3 +46,9 @@ The Dunning-Kruger Effect is a cognitive bias where people with limited knowledg
 ## 2026-11-27
 - Crows can recognize individual human faces and hold grudges for years — they've been observed recruiting other crows to mob a person who wronged them months earlier.
 - The longest-living vertebrate is the Greenland shark, which can live over 400 years; some alive today were born before the invention of the telescope.
+
+## 2026-12-11 — Frozen Light & The Humming Earth
+
+**Frozen light:** In 1999, physicists slowed light down to 17 meters per second — slower than a bicycle — by passing it through a Bose-Einstein condensate. In 2001, they stopped it completely for a fraction of a second. The universe's ultimate speed limit turns out to have an off switch.
+
+**The Earth hums:** The planet constantly produces a faint, low-frequency sound called "Earth's hum" or "background free oscillations." It's too deep for human ears (around 2–7 mHz) and wasn't confirmed until 1998. Its source is still debated — leading suspects include ocean waves and atmospheric pressure fluctuations.
