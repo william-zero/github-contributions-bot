@@ -52,3 +52,8 @@ The Dunning-Kruger Effect is a cognitive bias where people with limited knowledg
 **Frozen light:** In 1999, physicists slowed light down to 17 meters per second — slower than a bicycle — by passing it through a Bose-Einstein condensate. In 2001, they stopped it completely for a fraction of a second. The universe's ultimate speed limit turns out to have an off switch.
 
 **The Earth hums:** The planet constantly produces a faint, low-frequency sound called "Earth's hum" or "background free oscillations." It's too deep for human ears (around 2–7 mHz) and wasn't confirmed until 1998. Its source is still debated — leading suspects include ocean waves and atmospheric pressure fluctuations.
+
+## $(date +%Y-%m-%d) — Curious Quantities
+
+- A "smoot" is a unit of measurement equal to 5 feet 7 inches (170 cm), based on Oliver Smoot's height. In 1958, his MIT fraternity pledges used him as a human ruler to measure the Harvard Bridge — it's 364.4 smoots (plus one ear).
+- The shortest commercial flight in the world is between Westray and Papa Westray in Scotland's Orkney Islands — the scheduled flight time is just 2 minutes, though it's been completed in under a minute with a good tailwind.
