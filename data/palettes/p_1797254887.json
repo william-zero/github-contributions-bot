@@ -1,0 +1,14 @@
+{
+  "name": "Midnight Library",
+  "description": "Deep, contemplative tones for late-night coding sessions",
+  "colors": [
+    { "name": "ink",         "hex": "#0d0f14", "role": "background" },
+    { "name": "slate",       "hex": "#1a1e2a", "role": "surface" },
+    { "name": "moonstone",   "hex": "#2e3450", "role": "elevated" },
+    { "name": "starlight",   "hex": "#c8d0e8", "role": "primary-text" },
+    { "name": "parchment",   "hex": "#e8e0cc", "role": "secondary-text" },
+    { "name": "amber-lamp",  "hex": "#d4a85a", "role": "accent" },
+    { "name": "muted-teal",  "hex": "#4a8fa8", "role": "link" },
+    { "name": "dusty-rose",  "hex": "#b87a7a", "role": "warning" }
+  ]
+}
