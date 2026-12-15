@@ -1,0 +1,14 @@
+{
+  "name": "Terminal Nostalgia",
+  "description": "Colors that remind you of when computers were honest about being computers",
+  "mood": "retro-futuristic melancholy",
+  "colors": [
+    { "name": "CRT Phosphor Green", "hex": "#39FF14", "note": "the original programmer's color, still the best" },
+    { "name": "Amber Monitor", "hex": "#FFBF00", "note": "warm, slightly radioactive feeling" },
+    { "name": "Command Line Black", "hex": "#0A0A0A", "note": "not quite black, just the absence of pixels" },
+    { "name": "BIOS Blue", "hex": "#0000AA", "note": "the last thing you see before it asks about boot devices" },
+    { "name": "Error White", "hex": "#F0F0F0", "note": "the flash before the kernel panic" },
+    { "name": "Floppy Beige", "hex": "#D4C5A9", "note": "every computer used to be this color. why." },
+    { "name": "Cursor Blink", "hex": "#E0E0E0", "note": "you either see this or you don't, there is no between" }
+  ]
+}
