@@ -1,0 +1,14 @@
+{
+  "name": "Midnight Library",
+  "description": "Colors for people who read until 3am and pretend they meant to",
+  "mood": "intellectually exhausted",
+  "colors": [
+    { "name": "Deep Mahogany", "hex": "#3D1A1A", "note": "old bookshelves that have seen things" },
+    { "name": "Parchment Dust", "hex": "#F5EDD8", "note": "the color of every important document" },
+    { "name": "Lamp Oil Amber", "hex": "#D4891A", "note": "warm, slightly dangerous" },
+    { "name": "Footnote Grey", "hex": "#8A8A8A", "note": "smaller than the main text, but equally important" },
+    { "name": "Spine Creak Green", "hex": "#2D4A3E", "note": "the feeling of opening a stiff old book" },
+    { "name": "Marginalia Ink", "hex": "#1A1A2E", "note": "for writing tiny complaints in the margins" },
+    { "name": "Overdue Notice Red", "hex": "#C0392B", "note": "the library's true power" }
+  ]
+}
