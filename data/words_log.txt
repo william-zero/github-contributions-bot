@@ -156,3 +156,8 @@ ephemeral
 petrichor
 susurrus
 phosphene
+sonder
+liminal
+petrichor
+hiraeth
+vellichor
