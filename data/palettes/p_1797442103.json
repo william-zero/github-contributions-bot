@@ -1,0 +1,14 @@
+{
+  "name": "Arctic Aurora",
+  "description": "Colors of the Northern Lights over a frozen tundra",
+  "swatches": [
+    { "name": "Midnight Indigo",  "hex": "#0d1b2a", "role": "background" },
+    { "name": "Polar Night",      "hex": "#1b2a3b", "role": "surface" },
+    { "name": "Aurora Teal",      "hex": "#00b4d8", "role": "primary" },
+    { "name": "Aurora Green",     "hex": "#06d6a0", "role": "accent-1" },
+    { "name": "Aurora Violet",    "hex": "#7b2d8b", "role": "accent-2" },
+    { "name": "Polar Pink",       "hex": "#ef476f", "role": "highlight" },
+    { "name": "Ice White",        "hex": "#e8f4f8", "role": "text-primary" },
+    { "name": "Frost Blue",       "hex": "#90e0ef", "role": "text-secondary" }
+  ]
+}
