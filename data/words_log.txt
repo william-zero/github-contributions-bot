@@ -153,3 +153,6 @@ luminescent
 petrichor
 serendipity
 ephemeral
+petrichor
+susurrus
+phosphene
