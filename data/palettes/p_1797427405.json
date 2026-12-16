@@ -1,0 +1,16 @@
+{
+  "name": "Bioluminescent Deep Sea",
+  "description": "Colors inspired by the eerie glow of creatures in the midnight zone — where sunlight never reaches and life invents its own light.",
+  "colors": [
+    { "name": "Abyssal Black",   "hex": "#050a0f", "note": "the void between creatures" },
+    { "name": "Hadal Blue",      "hex": "#0d1f3c", "note": "deepest ocean pressure" },
+    { "name": "Anglerfish Lure", "hex": "#1a3a6b", "note": "dim ambient glow" },
+    { "name": "Dinoflagellate",  "hex": "#0047ab", "note": "blue flash on disturbed water" },
+    { "name": "Comb Jelly Rim",  "hex": "#00bfff", "note": "iridescent cilia shimmer" },
+    { "name": "Jellyfish Core",  "hex": "#7fffd4", "note": "aquamarine protein glow" },
+    { "name": "Green Lantern",   "hex": "#39ff14", "note": "neon bioluminescent pulse" },
+    { "name": "Dragon Fish Eye", "hex": "#ff4500", "note": "rare red vision organ" },
+    { "name": "Sea Pen Pink",    "hex": "#ff69b4", "note": "colonial anthozoan flush" },
+    { "name": "Ghost White",     "hex": "#f8f8ff", "note": "overexposed luminescent peak" }
+  ]
+}
