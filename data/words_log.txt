@@ -161,3 +161,6 @@ liminal
 petrichor
 hiraeth
 vellichor
+quixotic
+ephemeral
+serendipity
