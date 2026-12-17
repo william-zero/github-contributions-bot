@@ -1,0 +1,13 @@
+{
+  "name": "Deep Sea Bioluminescence",
+  "description": "Colors of creatures that glow in the ocean abyss",
+  "colors": [
+    { "name": "Midnight Trench", "hex": "#020b18" },
+    { "name": "Abyssal Blue", "hex": "#0a1f3d" },
+    { "name": "Glowing Plankton", "hex": "#00e5cc" },
+    { "name": "Anglerfish Lure", "hex": "#7af2e0" },
+    { "name": "Jellyfish Pulse", "hex": "#4fc3f7" },
+    { "name": "Deep Violet Void", "hex": "#1a0033" },
+    { "name": "Bioluminescent Green", "hex": "#39ff14" }
+  ]
+}
