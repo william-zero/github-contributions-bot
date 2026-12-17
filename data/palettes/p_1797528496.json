@@ -1,0 +1,12 @@
+{
+  "name": "Autumn Embers",
+  "description": "Warm tones of late October — burnt sienna, gold, and deep crimson",
+  "colors": [
+    {"name": "ember-red", "hex": "#C0392B"},
+    {"name": "harvest-gold", "hex": "#D4AC0D"},
+    {"name": "burnt-sienna", "hex": "#A04000"},
+    {"name": "russet", "hex": "#7B241C"},
+    {"name": "amber-glow", "hex": "#F39C12"},
+    {"name": "smoke-grey", "hex": "#717D7E"}
+  ]
+}
